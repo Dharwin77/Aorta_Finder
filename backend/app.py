@@ -278,6 +278,10 @@ def upload_model():
         return jsonify({"error": "File saved but failed to load model; check compatibility"}), 500
 
 
+@app.get("/")
+def index():
+    return jsonify({"service": "AortaFinder Backend", "status": "running"})
+
 @app.get("/health")
 def health():
     return jsonify({"ok": True, "device": str(DEVICE), "models_loaded": sorted(MODELS.keys())})
