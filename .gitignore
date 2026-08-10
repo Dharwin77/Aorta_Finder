@@ -16,7 +16,7 @@ env/
 .env
 
 # Trained model weights  (large binary files – upload separately or via Git LFS)
-backend/models/*.pth
+# backend/models/*.pth   <- removed from ignore so Render can access them (~27 MB total)
 backend/models/*.pt
 backend/models/*.ckpt
 backend/models/*.bin
