@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #0F172A;
+    background-color: #F8FAFC;
+  }
+}
+
+/* Custom Healthcare Dashboard Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Card rounded corner specification: subtle 10px rounded corners */
+.medical-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.medical-card-hover:hover {
+  box-shadow: 0 4px 12px 0 rgba(15, 23, 42, 0.08);
+  border-color: #CBD5E1;
+}
+
+/* Print specific styles for clinical report PDF / Print generation */
+@media print {
+  /* Force Chrome & PDF engines to render background colors, radial gradients, and heatmaps */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* 1. Hide top-level website elements (Navbar, main testing page sections, Footer, toolbar) */
+  nav,
+  main,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  /* 2. Reset html, body, and root wrappers to prevent scrolling/black backgrounds */
+  html, body, #root, #root > div {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* 3. Render report modal as standard static print container */
+  .report-modal-container {
+    position: static !important;
+    inset: auto !important;
+    display: block !important;
+    height: auto !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .report-modal-scroll {
+    position: static !important;
+    display: block !important;
+    height: auto !important;
+    width: 100% !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .report-modal-scroll > div {
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  #modal-report-content {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  /* Avoid breaking sections awkwardly across page boundaries */
+  .print-card {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* Ensure images scale nicely for print */
+  img {
+    max-width: 100% !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Page margins and layout */
+  @page {
+    size: portrait;
+    margin: 8mm 10mm;
+  }
+}
+
+

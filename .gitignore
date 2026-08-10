@@ -1,0 +1,78 @@
+# ============================================================
+# AortaFinder – Root .gitignore
+# ============================================================
+
+# ── Python / Backend ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Trained model weights  (large binary files – upload separately or via Git LFS)
+backend/models/*.pth
+backend/models/*.pt
+backend/models/*.ckpt
+backend/models/*.bin
+
+# Dataset  (never commit raw data)
+dataset/
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# ── Node / Frontend ──────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.cache/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── Editor / OS ──────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.sw?
+
+# ── Environment / Secrets (NEVER commit) ────────────────────
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ── Misc ─────────────────────────────────────────────────────
+website_archive/
+.claude/
+*.bak
+*.tmp
