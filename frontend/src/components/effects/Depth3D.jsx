@@ -66,7 +66,8 @@ export function DepthCard({ children, className = '', tilt = 10, lift = 22, vari
         rotateY: tilt ? rotateY : 0,
         z: tilt ? z : 0,
         boxShadow,
-        transformStyle: 'preserve-3d',
+        backfaceVisibility: 'hidden',
+        WebkitBackfaceVisibility: 'hidden',
         ...style,
       }}
       className={`relative will-change-transform rounded-2xl ${v.base} ${className}`}
@@ -78,10 +79,7 @@ export function DepthCard({ children, className = '', tilt = 10, lift = 22, vari
         />
       )}
       <div className={`pointer-events-none absolute inset-x-3 top-0 h-px bg-gradient-to-r from-transparent ${v.edge} to-transparent`} />
-      <div
-        style={tilt ? { transform: 'translateZ(28px)' } : undefined}
-        className="relative z-10 h-full flex flex-col min-h-0"
-      >
+      <div className="relative z-10 h-full flex flex-col min-h-0">
         {children}
       </div>
     </motion.div>
@@ -91,11 +89,10 @@ export function DepthCard({ children, className = '', tilt = 10, lift = 22, vari
 export function Rise3D({ children, delay = 0, className = '' }) {
   return (
     <motion.div
-      initial={{ opacity: 0, rotateX: 40, y: 70 }}
-      whileInView={{ opacity: 1, rotateX: 0, y: 0 }}
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-80px' }}
-      transition={{ duration: 0.75, delay, ease: [0.22, 1, 0.36, 1] }}
-      style={{ transformStyle: 'preserve-3d', transformPerspective: 1200 }}
+      transition={{ duration: 0.65, delay, ease: [0.22, 1, 0.36, 1] }}
       className={className}
     >
       {children}

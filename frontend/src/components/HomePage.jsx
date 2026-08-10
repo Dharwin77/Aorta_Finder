@@ -64,7 +64,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
     <div className="bg-white space-y-0 text-slate-800">
 
       {/* SECTION 1: HERO (Standard Light Workstation Concept) */}
-      <section className="relative bg-white border-b border-slate-200 py-16 lg:py-20 overflow-hidden [perspective:2000px]">
+      <section className="relative bg-white border-b border-slate-200 py-16 lg:py-20 overflow-hidden">
         <ParallaxBlob speed={0.12} className="-top-10 -left-16 w-[380px] h-[380px] bg-blue-400/10" />
         <ParallaxBlob speed={-0.08} className="top-40 -right-20 w-[320px] h-[320px] bg-indigo-400/10" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -108,7 +108,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
             </Rise3D>
 
             {/* Right Column - Workstation Preview */}
-            <Rise3D delay={0.15} className="lg:col-span-5 [perspective:1400px]">
+            <Rise3D delay={0.15} className="lg:col-span-5">
               <DepthCard variant="dark" tilt={7} className="p-4 relative">
                 <PerspectiveFloor className="rounded-b-2xl" />
                 <div className="absolute -top-4 -right-4 z-30">
@@ -150,7 +150,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
       </section>
 
       {/* SECTION 2: PATHOLOGY & CLINICAL DETECTION (Dark Slate Theme with Accents) */}
-      <section className="py-16 bg-slate-900 text-white border-b border-slate-950 relative overflow-hidden [perspective:1600px]">
+      <section className="py-16 bg-slate-900 text-white border-b border-slate-950 relative overflow-hidden">
         {/* Subtle grid background */}
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:24px_24px]"></div>
         <ParallaxBlob speed={0.1} className="top-10 right-1/4 w-[300px] h-[300px] bg-blue-500/10" />
@@ -174,7 +174,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
               </div>
             </div>
 
-            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 lg:pt-0 [perspective:1200px]">
+            <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 lg:pt-0">
 
               {/* Metric Card 1 */}
               <DepthCard variant="dark" tilt={8} className="p-5 space-y-3">
@@ -242,7 +242,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
       </section>
 
       {/* SECTION 4: FIVE CUSTOM ARCHITECTURES (Clean Grid with Hover Glows on Blue Gradient details) */}
-      <section className="py-16 bg-white border-b border-slate-200 [perspective:1800px]">
+      <section className="py-16 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
           <Rise3D className="flex flex-col md:flex-row md:items-end justify-between mb-10 border-l-4 border-blue-600 pl-4">
@@ -306,7 +306,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
             </h2>
           </Rise3D>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch [perspective:1600px]">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
             {/* Interactive Timeline Controls */}
             <div className="lg:col-span-2 space-y-2 flex flex-col justify-center">
               {workflowSteps.map((step) => {
@@ -369,7 +369,7 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
       </section>
 
       {/* SECTION 6: CTA (Deep Blue Graphic Footer Card) */}
-      <section className="py-16 bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 text-white text-center border-b border-slate-950 relative overflow-hidden [perspective:1600px]">
+      <section className="py-16 bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 text-white text-center border-b border-slate-950 relative overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff03_1px,transparent_1px),linear-gradient(to_bottom,#ffffff03_1px,transparent_1px)] bg-[size:32px_32px]"></div>
         <PerspectiveFloor />
 
