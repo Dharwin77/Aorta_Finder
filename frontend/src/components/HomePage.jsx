@@ -227,13 +227,13 @@ export default function HomePage({ onStartUpload, setActiveTab }) {
             <div className="w-12 h-1 bg-blue-600 mx-auto mt-3"></div>
           </Rise3D>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 [perspective:1200px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {keyAdvantages.map((adv, idx) => (
               <DepthCard key={idx} tilt={8} className="p-6 border-t-4 border-t-blue-600 flex flex-col justify-between">
                 <div>
-                  <span className="text-2xl font-black font-mono text-slate-200 block mb-2">0{idx + 1}</span>
-                  <h3 className="text-xs font-extrabold text-slate-950 uppercase tracking-wider font-['Montserrat',sans-serif] mb-2">{adv.title}</h3>
-                  <p className="text-[11px] text-slate-650 leading-relaxed font-normal">{adv.desc}</p>
+                  <span className="text-2xl font-black font-mono text-blue-600/25 block mb-2">0{idx + 1}</span>
+                  <h3 className="text-xs font-extrabold text-slate-900 uppercase tracking-wider font-['Montserrat',sans-serif] mb-2">{adv.title}</h3>
+                  <p className="text-sm text-slate-600 leading-relaxed font-normal">{adv.desc}</p>
                 </div>
               </DepthCard>
             ))}

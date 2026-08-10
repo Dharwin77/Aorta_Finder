@@ -43,7 +43,7 @@ export default function ModelComparison({ currentCase }) {
               <h3 className="text-xl font-bold text-white tracking-tight mt-1">
                 {bestModel?.name || 'AortaFormer'} reached the strongest confidence for this scan.
               </h3>
-              <p className="text-emerald-200 text-xs mt-0.5">
+              <p className="text-emerald-100 text-sm mt-0.5">
                 The backend ensemble combines the five trained models into a single prediction for the uploaded image.
               </p>
             </div>
@@ -62,7 +62,6 @@ export default function ModelComparison({ currentCase }) {
           </div>
         </motion.div>
 
-        <div className="[perspective:1600px]">
         <DepthCard tilt={3} lift={10} className="overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
@@ -94,7 +93,7 @@ export default function ModelComparison({ currentCase }) {
                             </span>
                           )}
                         </div>
-                        <p className="text-xs text-slate-500 line-clamp-1 mt-0.5">{model.description}</p>
+                        <p className="text-xs text-slate-600 line-clamp-2 mt-0.5">{model.description}</p>
                       </td>
 
                       <td className="py-4 px-4 font-mono font-bold text-slate-800">{model.accuracy}</td>
@@ -126,7 +125,6 @@ export default function ModelComparison({ currentCase }) {
             </table>
           </div>
         </DepthCard>
-        </div>
       </div>
     </section>
   );

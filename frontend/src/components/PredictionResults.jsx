@@ -30,7 +30,6 @@ export default function PredictionResults({ caseData, onRetry, isProcessing }) {
         </Rise3D>
 
         {/* Large Medical Result Card */}
-        <div className="max-w-4xl mx-auto [perspective:1600px]">
         <DepthCard tilt={5} lift={16} className="p-6 md:p-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             
@@ -145,7 +144,6 @@ export default function PredictionResults({ caseData, onRetry, isProcessing }) {
 
           </div>
         </DepthCard>
-        </div>
 
       </div>
     </section>
