@@ -111,7 +111,7 @@ export default function LLMExplanation({ caseData, gradcamRegion = '', explanati
             <span>AI Clinical Explanation Engine</span>
           </div>
           <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight mb-2">
-            LLM Explanation
+            GenAI Explanation
           </h2>
           <p className="text-slate-600 text-sm">
             Comprehensive AI-assisted thoracic radiology report with explainability analysis

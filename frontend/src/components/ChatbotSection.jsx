@@ -149,7 +149,7 @@ export default function ChatbotSection({ caseData, explanationData }) {
 
         {/* Chat Interface Layout — tilt disabled (tilt=0) so typing/scrolling stays crisp; depth kept via shadow/lift */}
         <div className="max-w-4xl mx-auto [perspective:1600px]">
-        <DepthCard tilt={0} lift={8} className="overflow-hidden flex flex-col h-[520px]">
+        <DepthCard tilt={0} lift={8} className="overflow-hidden flex flex-col h-[700px]">
           
           {/* Chat Header Status */}
           <div className="bg-slate-950 text-white px-6 py-4 flex items-center justify-between border-b border-slate-800">
@@ -198,7 +198,7 @@ export default function ChatbotSection({ caseData, explanationData }) {
                       </div>
                     )}
                     
-                    <div className={`p-4 rounded-2xl max-w-[80%] text-sm shadow-sm leading-relaxed ${
+                    <div className={`p-4 rounded-2xl max-w-[85%] text-sm shadow-sm leading-relaxed ${
                       isAssistant 
                         ? 'bg-white border border-slate-200 text-slate-800 rounded-tl-none' 
                         : 'bg-gradient-to-r from-blue-600 to-indigo-700 text-white rounded-tr-none'

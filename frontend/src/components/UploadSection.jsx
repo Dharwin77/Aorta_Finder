@@ -202,7 +202,7 @@ export default function UploadSection({ onUploadComplete, onSelectPreset, isProc
                       />
                       <div>
                         <div className="text-xs font-bold text-slate-900 group-hover:text-blue-700">
-                          {preset.patientId} • {preset.gender}, {preset.age}y
+                          {preset.patientId}
                         </div>
                         <div className="text-[11px] text-slate-500 font-medium">
                           {preset.condition}

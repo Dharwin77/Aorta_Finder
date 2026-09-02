@@ -430,7 +430,7 @@ def generate_clinical_explanation(prediction: str, confidence: float, model_name
         )
 
         payload = {
-            "model": "llama-3.1-8b-instant",
+            "model": "openai/gpt-oss-20b",
             "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt}
@@ -456,7 +456,7 @@ def generate_clinical_explanation(prediction: str, confidence: float, model_name
             content_str = res_data["choices"][0]["message"]["content"]
             parsed_json = json.loads(content_str)
             if isinstance(parsed_json, dict) and "section_1_detected_condition" in parsed_json:
-                print(f"[LLM Explanation] Successfully generated 10-section report via Groq API (llama-3.1-8b-instant).")
+                print(f"[GenAI Explanation] Successfully generated 10-section report via Groq API (openai/gpt-oss-20b).")
                 return parsed_json
     except Exception as e:
         print(f"[LLM Explanation] Groq API call fallback triggered: {e}")
@@ -668,7 +668,7 @@ def chat():
             })
 
         payload = {
-            "model": "llama-3.1-8b-instant",
+            "model": "openai/gpt-oss-20b",
             "messages": groq_messages,
             "temperature": 0.2,
             "max_tokens": 512
